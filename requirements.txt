@@ -1,0 +1,9 @@
+# core
+numpy
+scikit-learn
+torch
+transformers
+sentence-transformers
+drain3
+pytest
+

@@ -1,0 +1,73 @@
+# ------------------------------
+# Python basics
+# ------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.so
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment files
+.env.local
+*.env
+
+# ------------------------------
+# Project data & generated files
+# ------------------------------
+
+# Drain3 state
+drain_state/
+drain_state.bin
+drain3_state.bin
+
+# Model artifacts
+models/
+*.pkl
+
+# Datasets & logs
+logs_dataset.json
+detection_results.json
+templates_registry.json
+
+# Embeddings cache (if added later)
+emb_cache/
+*.npy
+
+# Training caches
+*.cache
+.cache/
+
+# ------------------------------
+# Build, packaging & dist
+# ------------------------------
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# ------------------------------
+# IDE/editor junk
+# ------------------------------
+.vscode/
+.idea/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Python installer/support
+# ------------------------------
+pip-wheel-metadata/
+pip-log.txt
