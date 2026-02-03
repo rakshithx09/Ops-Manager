@@ -1,0 +1,109 @@
+[
+  {
+    "tenant": "acme",
+    "service": "auth",
+    "issues": {
+      "memory_underutilized": {
+        "avg_used_mb": 122.43,
+        "allocated_mb": 512,
+        "utilization": 0.24
+      }
+    },
+    "suggestion": "Memory allocation exceeds usage \u2014 reduce container memory limits"
+  },
+  {
+    "tenant": "acme",
+    "service": "orders",
+    "issues": {
+      "memory_underutilized": {
+        "avg_used_mb": 730.22,
+        "allocated_mb": 4096,
+        "utilization": 0.18
+      }
+    },
+    "suggestion": "Memory allocation exceeds usage \u2014 reduce container memory limits"
+  },
+  {
+    "tenant": "acme",
+    "service": "inventory",
+    "issues": {
+      "memory_underutilized": {
+        "avg_used_mb": 62.16,
+        "allocated_mb": 512,
+        "utilization": 0.12
+      }
+    },
+    "suggestion": "Memory allocation exceeds usage \u2014 reduce container memory limits"
+  },
+  {
+    "tenant": "acme",
+    "service": "search",
+    "issues": {
+      "cpu_underutilized": 9.11,
+      "memory_underutilized": {
+        "avg_used_mb": 79.01,
+        "allocated_mb": 1024,
+        "utilization": 0.08
+      },
+      "overprovisioned_replicas": {
+        "avg_requests_per_min": 13.89,
+        "replicas": 3
+      }
+    },
+    "suggestion": "CPU usage is consistently low \u2014 consider downsizing instance type | Memory allocation exceeds usage \u2014 reduce container memory limits | Low request rate with multiple replicas \u2014 reduce replica count or enable autoscaling | Service appears heavily overprovisioned \u2014 consider full right-sizing review"
+  },
+  {
+    "tenant": "beta",
+    "service": "auth",
+    "issues": {
+      "memory_underutilized": {
+        "avg_used_mb": 245.58,
+        "allocated_mb": 1024,
+        "utilization": 0.24
+      }
+    },
+    "suggestion": "Memory allocation exceeds usage \u2014 reduce container memory limits"
+  },
+  {
+    "tenant": "beta",
+    "service": "orders",
+    "issues": {
+      "memory_underutilized": {
+        "avg_used_mb": 83.82,
+        "allocated_mb": 512,
+        "utilization": 0.16
+      }
+    },
+    "suggestion": "Memory allocation exceeds usage \u2014 reduce container memory limits"
+  },
+  {
+    "tenant": "beta",
+    "service": "inventory",
+    "issues": {
+      "cpu_underutilized": 13.65,
+      "memory_underutilized": {
+        "avg_used_mb": 386.98,
+        "allocated_mb": 4096,
+        "utilization": 0.09
+      }
+    },
+    "suggestion": "CPU usage is consistently low \u2014 consider downsizing instance type | Memory allocation exceeds usage \u2014 reduce container memory limits | Service appears heavily overprovisioned \u2014 consider full right-sizing review"
+  },
+  {
+    "tenant": "beta",
+    "service": "search",
+    "issues": {
+      "cpu_underutilized": 9.67,
+      "memory_underutilized": {
+        "avg_used_mb": 288.11,
+        "allocated_mb": 4096,
+        "utilization": 0.07
+      },
+      "overprovisioned_replicas": {
+        "avg_requests_per_min": 15.29,
+        "replicas": 4
+      }
+    },
+    "suggestion": "CPU usage is consistently low \u2014 consider downsizing instance type | Memory allocation exceeds usage \u2014 reduce container memory limits | Low request rate with multiple replicas \u2014 reduce replica count or enable autoscaling | Service appears heavily overprovisioned \u2014 consider full right-sizing review"
+  }
+]

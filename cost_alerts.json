@@ -1,0 +1,80 @@
+[
+  {
+    "tenant": "beta",
+    "template_id": "T3",
+    "window": 1769758800,
+    "cost_risks": {
+      "count": {
+        "current": 20,
+        "baseline": 1.0,
+        "multiplier": 20.0
+      }
+    },
+    "suggestion": "Reduce log verbosity or add sampling"
+  },
+  {
+    "tenant": "acme",
+    "template_id": "T14",
+    "window": 1769758800,
+    "cost_risks": {
+      "count": {
+        "current": 20,
+        "baseline": 1.0,
+        "multiplier": 20.0
+      }
+    },
+    "suggestion": "Reduce log verbosity or add sampling"
+  },
+  {
+    "tenant": "beta",
+    "template_id": "T13",
+    "window": 1769758800,
+    "cost_risks": {
+      "count": {
+        "current": 20,
+        "baseline": 1.0,
+        "multiplier": 20.0
+      }
+    },
+    "suggestion": "Reduce log verbosity or add sampling"
+  },
+  {
+    "tenant": "beta",
+    "template_id": "T12",
+    "window": 1769758800,
+    "cost_risks": {
+      "count": {
+        "current": 20,
+        "baseline": 1.0,
+        "multiplier": 20.0
+      }
+    },
+    "suggestion": "Reduce log verbosity or add sampling"
+  },
+  {
+    "tenant": "acme",
+    "template_id": "T6",
+    "window": 1769758800,
+    "cost_risks": {
+      "count": {
+        "current": 20,
+        "baseline": 1.0,
+        "multiplier": 20.0
+      }
+    },
+    "suggestion": "Reduce log verbosity or add sampling"
+  },
+  {
+    "tenant": "acme",
+    "template_id": "T18",
+    "window": 1769758800,
+    "cost_risks": {
+      "count": {
+        "current": 20,
+        "baseline": 1.0,
+        "multiplier": 20.0
+      }
+    },
+    "suggestion": "Reduce log verbosity or add sampling"
+  }
+]
